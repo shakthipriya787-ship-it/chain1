@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./Login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <title>Sign Up</title>
+    <style>
+      /* Corrected Link Position inside the Card Container */
+      .signup-container .back-home {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        color: #38bdf8; /* Uses your theme's brand light blue tint */
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.95rem;
+        align-self: flex-start; /* Aligns to the left side exactly like the image */
+        margin-bottom: 12px;
+        transition: color 0.25s ease, transform 0.25s ease;
+      }
+
+      .signup-container .back-home:hover {
+        color: #7dd3fc;
+        transform: translateX(-3px);
+      }
+
+      .signup-brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: clamp(110px, 22vw, 160px);
+        margin: 0 auto 18px;
+        padding: 0;
+        background: transparent;
+        box-shadow: none;
+        transition:
+          transform 0.25s ease,
+          opacity 0.25s ease;
+      }
+
+      .signup-brand:hover {
+        transform: translateY(-2px);
+        opacity: 0.92;
+      }
+
+      .signup-brand img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .or {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 16px 0;
+        color: #cbd5e1;
+        font-size: clamp(13px, 2.6vw, 15px);
+        font-weight: 600;
+        line-height: 1;
+        text-align: center;
+        text-transform: lowercase;
+      }
+
+      .or::before,
+      .or::after {
+        content: "";
+        flex: 1;
+        max-width: 130px;
+        height: 1px;
+        background: rgba(148, 163, 184, 0.28);
+      }
+
+      /* Premium Brand Color Override for Create Account Button */
+      .signup-container .submit-btn-fixed {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-radius: 12px;
+        background: #38bdf8;
+        color: #07111f;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 4px 14px rgba(56, 189, 248, 0.25);
+        transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .signup-container .submit-btn-fixed:hover {
+        background: #0ea5e9;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+      }
+
+      @media (max-width: 560px) {
+        .signup-brand {
+          width: clamp(96px, 38vw, 130px);
+          margin-bottom: 14px;
+        }
+
+        .or {
+          gap: 10px;
+          margin: 14px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="container signup-container" style="display: flex; flex-direction: column;">
+      
+      <!-- Back to Home Link matches perfectly right at the top inside the card panel -->
+      <a href="index.html" class="back-home">
+        <i class="fa-solid fa-arrow-left-long"></i> Back to Home
+      </a>
+
+      <div class="logo">
+        <a class="signup-brand" href="index.html" aria-label="Stackly home">
+          <img src="./Images/Stackly_logo.webp" alt="Stackly Logo" />
+        </a>
+        <h2>Create Account</h2>
+        <p>Join the Stackly Chain Management Portal</p>
+      </div>
+
+      <form id="signupForm" class="login-form">
+        <input type="text" placeholder="Full Name" pattern="[A-Za-z\s]+" title="Only alphabets allowed" required />
+
+        <input type="email" placeholder="Email Address" pattern="[a-zA-Z0-9._%+\-]+@gmail\.com$" title="Only @gmail.com emails accepted" required />
+
+        <div class="password-field">
+          <input
+            type="password"
+            class="password-input"
+            placeholder="Create Password"
+            minlength="6"
+            required
+          />
+          <button
+            type="button"
+            class="password-toggle"
+            aria-label="Show password"
+          >
+            <i class="fa-regular fa-eye"></i>
+          </button>
+        </div>
+
+        <div class="password-field">
+          <input
+            type="password"
+            class="password-input"
+            placeholder="Confirm Password"
+            minlength="6"
+            required
+          />
+          <button
+            type="button"
+            class="password-toggle"
+            aria-label="Show password"
+          >
+            <i class="fa-regular fa-eye"></i>
+          </button>
+        </div>
+
+        <select id="accountType" required>
+          <option value="">Select Account Type</option>
+          <option value="vendor">Vendor</option>
+          <option value="operations">Operations</option>
+        </select>
+
+        <div class="terms">
+          <label>
+            <input type="checkbox" id="termsCheckbox" required />
+            I agree to the <a href="#" class="terms-link">Terms &amp; Conditions</a>
+          </label>
+        </div>
+
+        <!-- Clean solid brand blue background applied here -->
+        <button type="submit" class="submit-btn submit-btn-fixed">Create Account</button>
+
+        <p class="signup-text">
+          Already have an account?
+          <a href="Login.html">Login</a>
+        </p>
+      </form>
+
+      <div class="portal-features">
+        <div><i class="fa-solid fa-shield-halved"></i> Secure Access</div>
+        <div><i class="fa-solid fa-chart-line"></i> Live Insights</div>
+        <div><i class="fa-solid fa-truck-fast"></i> Smart Logistics</div>
+        <div><i class="fa-solid fa-warehouse"></i> Warehouse Control</div>
+      </div>
+    </div>
+
+    <script src="Signup.js"></script>
+  </body>
+</html>

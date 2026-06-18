@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+a,
+p {
+  font-family: "Outfit", Arial, sans-serif;
+}
+
+.message h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 800;
+}
+
+body {
+  height: 100%;
+  font-family: sans-serif;
+  background: #0b0c2a;
+  color: antiquewhite;
+  overflow: hidden;
+}
+
+.space {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: transparent url("./Images/stars.png") repeat;
+  background-size: contain;
+  animation: movestars 100s linear infinite;
+}
+@keyframes movestars {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-100px, -1000px);
+  }
+}
+.astronaut {
+  position: relative;
+  z-index: 2;
+}
+.astronaut img {
+  width: 200px;
+  animation: float 5s ease-in-out infinite;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(1.5deg);
+  }
+}
+.message {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: 30px;
+}
+.message h1 {
+  font-size: 96px;
+  margin-bottom: 8px;
+}
+.message p {
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: #ccc;
+}
+.home-btn {
+  display: inline-block;
+  margin-top: 16px;
+  text-decoration: none;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #00bcd4, #22d3ee);
+  color: #052236;
+  border-radius: 25px;
+  font-weight: bold;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.home-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(34, 211, 238, 0.35);
+}
+.message a {
+  text-decoration: none;
+  padding: 12px 24px;
+  background: #00bcd4;
+  color: white;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.message a:hover {
+  background-color: #0194a4;
+}
+@media (max-width: 768px) {
+  .message h1 {
+    font-size: 80px;
+  }
+
+  .message p {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .astronaut img {
+    width: 150px;
+  }
+  .message h1 {
+    font-size: 48px;
+  }
+  .message p {
+    font-size: 18px;
+  }
+  .message a {
+    font-size: 20px;
+    padding: 10px 20px;
+  }
+  .home-btn {
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .message h1 {
+    font-size: 36px;
+  }
+
+  .message p {
+    font-size: 16px;
+  }
+}

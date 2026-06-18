@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Page Not Found</title>
+    <link rel="stylesheet" href="./Not found.css" />
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="heading">
+        <div class="logo">
+          <a href="index.html">
+            <img
+              src="./Images/Stackly_logo.webp"
+              class="img"
+              alt="Stackly Logo"
+            />
+          </a>
+        </div>
+
+        <ul class="link" id="mainNav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Features.html">Features</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Blog.html">Blog</a></li>
+          <li><a href="Finance.html">Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="signup-li"><a href="Signup.html">Sign Up</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="Login.html" class="login-btn">
+            <i class="fa-solid fa-user"></i> Login
+          </a>
+          <a href="Signup.html" class="signup-btn">
+            <i class="fa-solid fa-user-plus"></i> Sign Up
+          </a>
+        </div>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <i class="fa-solid fa-bars" id="menuIcon"></i>
+        </button>
+      </nav>
+    </header>
+    <div class="space">
+      <div class="stars"></div>
+      <div class="astronaut">
+        <img src="./Images/astronaut-removebg-preview.png" alt="Astronaut" />
+      </div>
+      <div class="message">
+        <h1>404</h1>
+        <p>
+          Oops! The page you requested is still loading into our logistics
+          portal.
+        </p>
+         <a class="home-btn" href="javascript:history.back()">Go Back</a>
+        <a class="home-btn" href="index.html">Go Home</a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

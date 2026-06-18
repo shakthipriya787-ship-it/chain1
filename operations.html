@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stackly CM Dashboard</title>
+    <link rel="stylesheet" href="operations.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-main">
+        <div class="topbar-left">
+          <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="logo">
+            <a href="index.html">
+              <img src="./Images/Stackly_logo.webp" alt="Stackly Logo" />
+            </a>
+          </div>
+        </div>
+        
+        <div class="topbar-right">
+          <div class="user-profile-header">
+            <span class="welcome-text">Welcome, <strong id="operationsWelcomeName">Operations</strong></span>
+            <img
+              class="topbar-avatar"
+              src="./Images/default-avatar-profile-icon-social-media-user-image-gray-avatar-icon-blank-profile-silhouette-illustration-vector.webp"
+              alt="User avatar"
+              width="36"
+              height="36"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <img src="./Images/Stackly_logo.webp" alt="Stackly Logo" class="sidebar-logo-img" />
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <div class="sidebar-profile">
+        <img
+          class="sidebar-avatar"
+          src="./Images/default-avatar-profile-icon-social-media-user-image-gray-avatar-icon-blank-profile-silhouette-illustration-vector.webp"
+          alt="User avatar"
+        />
+        <div class="sidebar-profile-info">
+          <p class="sidebar-welcome">Welcome,</p>
+          <h3 class="sidebar-user-name"><span id="operationsName">Operations</span></h3>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul class="sidebar-menu">
+          <li class="active">
+            <a href="operations.html"><i class="fa-solid fa-chart-pie"></i> <span class="menu-text">Dashboard</span></a>
+          </li>
+          <li>
+            <a href="./Not found.html"><i class="fa-solid fa-box"></i> <span class="menu-text">Shipments</span></a>
+          </li>
+          <li>
+            <a href="./Not found.html"><i class="fa-solid fa-warehouse"></i> <span class="menu-text">Warehouses</span></a>
+          </li>
+          <li>
+            <a href="./Not found.html"><i class="fa-solid fa-truck"></i> <span class="menu-text">Fleet Tracking</span></a>
+          </li>
+          <li>
+            <a href="./Not found.html"><i class="fa-solid fa-chart-column"></i> <span class="menu-text">Inventory</span></a>
+          </li>
+          <li>
+            <a href="./Not found.html"><i class="fa-solid fa-circle-question"></i> <span class="menu-text">Support</span></a>
+          </li>
+          <li class="logout-menu-item">
+            <a href="Login.html?logout"><i class="fa-solid fa-right-from-bracket"></i> <span class="menu-text">Log out</span></a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+      <main class="main-content">
+        <div class="content-header">
+          <div class="header-left">
+            <h1>Operations Dashboard</h1>
+          </div>
+        </div>
+      <section class="dashboard-main">
+
+        <section class="stats-grid">
+          <div class="card">
+            <p>Shipments</p>
+            <h2>284</h2>
+          </div>
+
+          <div class="card">
+            <p>Vehicles</p>
+            <h2>847</h2>
+          </div>
+
+          <div class="card">
+            <p>Clients</p>
+            <h2>3,142</h2>
+          </div>
+
+          <div class="card">
+            <p>Revenue</p>
+            <h2>Rs.2.4Cr</h2>
+          </div>
+        </section>
+
+        <section class="table-card">
+          <div class="table-header">
+            <h2>All Clients</h2>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Shipment</th>
+                <th>Total</th>
+                <th>GST</th>
+                <th>Agent</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Trucking</td>
+                <td>302</td>
+                <td>98.7%</td>
+                <td>John</td>
+              </tr>
+
+              <tr>
+                <td>Shipping</td>
+                <td>220</td>
+                <td>99.1%</td>
+                <td>David</td>
+              </tr>
+
+              <tr>
+                <td>Analyzing</td>
+                <td>320</td>
+                <td>98.0%</td>
+                <td>Breton</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+
+      <script src="./operations.js"></script>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Company Info -->
+        <div class="footer-column">
+          <div class="footer-logo">
+            <div class="logo-box">
+              <a href="index.html">
+                <img
+                  src="./Images/Stackly_logo.webp"
+                  class="img"
+                  alt="Stackly Logo"
+                />
+              </a>
+            </div>
+
+            <div>
+              <span>CHAIN MANAGEMENT</span>
+            </div>
+          </div>
+
+          <p class="footer-desc">
+            Delivering efficiency through intelligent logistics, warehouse
+            automation, fleet management,real-time chain management visibility .
+          </p>
+
+          <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            Chennai, Tamil Nadu, India – 600001
+          </div>
+
+          <div class="social-links">
+            <a href="Not found.html"><i class="fab fa-facebook-f"></i></a>
+            <a href="Not found.html"><i class="fab fa-instagram"></i></a>
+            <a href="Not found.html"><i class="fab fa-linkedin-in"></i></a>
+            <a href="Not found.html"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Features.html">Features</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="Finance.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Login.html">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-column">
+          <h3>Services</h3>
+
+          <ul>
+            <li><a href="Not found.html">Shipment Tracking</a></li>
+            <li><a href="Not found.html">Fleet Management</a></li>
+            <li><a href="Not found.html">Warehouse Operations</a></li>
+            <li><a href="Not found.html">Inventory Control</a></li>
+            <li><a href="Not found.html">Procurement</a></li>
+            <li><a href="Not found.html">Supplier Management</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-column">
+          <h3>Resources</h3>
+
+          <ul>
+            <li><a href="Not found.html">Customer Portal</a></li>
+            <li><a href="Not found.html">Analytics Dashboard</a></li>
+            <li><a href="Not found.html">Reports</a></li>
+            <li><a href="Not found.html">Case Studies</a></li>
+            <li><a href="Not found.html">Support Center</a></li>
+            <li><a href="Not found.html">Documentation</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column" id="contact">
+          <h3>Contact & Support</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            1800-STACKLY
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-mobile-screen"></i>
+            +91 98765 43210
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            support@stacklycm.com
+          </div>
+
+          <div class="contact-item emergency">
+            <i class="fa-solid fa-headset"></i>
+            24/7 Logistics Support
+          </div>
+
+          <div class="hours">
+            <div>
+              <strong>Operations</strong>
+              <span>24 Hours</span>
+            </div>
+
+            <div>
+              <strong>Warehouse</strong>
+              <span>Mon - Sat</span>
+            </div>
+
+            <div class="highlight">
+              <strong>Tracking</strong>
+              <span>Real-Time Updates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p class="footer-copy">
+          © 2026 Stackly Chain Management. Made with Salem, Tamil Nadu.
+        </p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span>|</span>
+          <a href="terms.html">Terms & Conditions</a>
+        </div>
+      </div>
+    </footer>
+    </div>
+  </body>
+</html>

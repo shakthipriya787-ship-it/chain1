@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clients - Stackly</title>
+    <link rel="stylesheet" href="page-style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <script>
+      (function() {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('dashboard') === 'operations') {
+          var link = document.querySelector('.top-link');
+          if (link) {
+            link.href = '../operations.html';
+            link.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Back to Dashboard';
+          }
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <a class="top-link" href="../vendor-dashboard.html"><i class="fa-solid fa-arrow-left"></i> Back to Vendor Dashboard</a>
+      <section class="hero">
+        <span>Accounts</span>
+        <h1>Clients</h1>
+        <p>Review client accounts, shipment volume, billing status, and service performance.</p>
+      </section>
+      <section class="content-grid">
+        <article class="info-card"><i class="fa-solid fa-users"></i><h2>Client List</h2><p>Keep buyer and partner records organized for daily operations.</p></article>
+        <article class="info-card"><i class="fa-solid fa-file-invoice"></i><h2>Billing</h2><p>Check invoices, GST details, and pending payment actions.</p></article>
+        <article class="info-card"><i class="fa-solid fa-star"></i><h2>Service Score</h2><p>Monitor satisfaction, delivery success, and issue resolution.</p></article>
+      </section>
+    </main>
+  </body>
+</html>
